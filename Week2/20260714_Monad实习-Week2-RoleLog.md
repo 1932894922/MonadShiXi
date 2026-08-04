@@ -66,3 +66,4 @@
 | Ops 工作流 SOP | 🔲 |
 | Week 1 Build Log + Mini Demo 0 | ✅ 已完成提交 |
 | Role Choice Card | ✅ 已完成提交 |
+| Moss PR #126（simple-flow README） | ✅ 8/4 APPROVED，两轮 review 后通过，等待合并 |
