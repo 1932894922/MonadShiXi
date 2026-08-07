@@ -10,8 +10,7 @@ MonadShiXi/
 ├── Week2/          Ops 方向确认 + Role Log + AI 协作记录 + Moss 开源调研
 ├── Week3/          Builder Profile + 团队协作 + 反馈改进 + Mini Demo
 ├── Week4/          Idea 验证 + Team Card + Hackathon Start Card
-├── Week5-黑客松-MonadAgentReputationLayer/   Hackathon Final Submission
-└── Web3技术分享笔记-Cooper.md
+└── Week5-黑客松-MonadAgentReputationLayer/   Hackathon Final Submission
 ```
 
 ## Week 概览
